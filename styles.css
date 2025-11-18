@@ -1,0 +1,6 @@
+body {font-family: Arial; margin:0;}
+header {background:#333; color:white; padding:20px;}
+nav ul {list-style:none; display:flex; gap:20px;}
+nav a {color:white; text-decoration:none;}
+.hero {padding:40px;}
+footer {background:#222; color:white; text-align:center; padding:10px; margin-top:20px;}
